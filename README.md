@@ -22,6 +22,6 @@ An end-to-end exploratory data analysis and interactive business intelligence da
 ## Repository Structure
 * `netflix_titles.csv` — Raw Netflix catalog dataset
 * `netflix_cleaned.csv` — Cleaned 8,806-row dataset exported from Python
-* `netflix_analysis.ipynb` — Python data cleaning, validation, and EDA notebook
+* `netflix_project.ipynb` — Python data cleaning, validation, and EDA notebook
 * `Netflix_Analysis.pbix` — Interactive Power BI dashboard file
 * `dashboard_preview.png` — Dashboard preview image
